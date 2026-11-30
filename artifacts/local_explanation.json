@@ -1,0 +1,125 @@
+{
+  "date": "2025-12-02",
+  "district": "Восток",
+  "model_version": "retrain-20261130T094521560505Z",
+  "prediction": 277.2894454536658,
+  "reference_prediction": 318.5057993762568,
+  "sum_check": 0.0,
+  "contributions": [
+    {
+      "feature": "trips_roll_mean_28",
+      "value": "288.64285714285717",
+      "reference": "303.0892857142857",
+      "contribution": -8.335892640299505
+    },
+    {
+      "feature": "trips_roll_mean_7",
+      "value": "259.7142857142857",
+      "reference": "302.42857142857144",
+      "contribution": -4.657991572841301
+    },
+    {
+      "feature": "trips_lag_7",
+      "value": "279.0",
+      "reference": "304.5",
+      "contribution": -0.8513570491332203
+    },
+    {
+      "feature": "trips_lag_1",
+      "value": "353.0",
+      "reference": "305.0",
+      "contribution": 0.9471384929143261
+    },
+    {
+      "feature": "trips_lag_14",
+      "value": "303.0",
+      "reference": "304.0",
+      "contribution": -0.02775050881126706
+    },
+    {
+      "feature": "station_count_prev_day",
+      "value": "33.0",
+      "reference": "30.0",
+      "contribution": -9.911004186909938
+    },
+    {
+      "feature": "available_bikes_prev_day",
+      "value": "586.0",
+      "reference": "540.0",
+      "contribution": 7.1404754453755155
+    },
+    {
+      "feature": "temp_c_prev_day",
+      "value": "4.84",
+      "reference": "10.940000000000001",
+      "contribution": -8.494272987876798
+    },
+    {
+      "feature": "trips_roll_std_7",
+      "value": "55.17159379522086",
+      "reference": "50.423680787995636",
+      "contribution": -0.3678708010363829
+    },
+    {
+      "feature": "is_weekend",
+      "value": "0",
+      "reference": "0.0",
+      "contribution": 0.0
+    },
+    {
+      "feature": "closed_stations_prev_day",
+      "value": "1.0",
+      "reference": "1.0",
+      "contribution": 0.0
+    },
+    {
+      "feature": "dow",
+      "value": "1",
+      "reference": "3.0",
+      "contribution": -0.28806179612673066
+    },
+    {
+      "feature": "day_of_year",
+      "value": "336",
+      "reference": "182.5",
+      "contribution": -55.41862977713481
+    },
+    {
+      "feature": "month",
+      "value": "12",
+      "reference": "7.0",
+      "contribution": 38.64787833568017
+    },
+    {
+      "feature": "wind_kmh_prev_day",
+      "value": "20.95",
+      "reference": "15.025",
+      "contribution": 2.6237208465354778
+    },
+    {
+      "feature": "rain_mm_prev_day",
+      "value": "0.0",
+      "reference": "1.3250000000000002",
+      "contribution": -2.2227357229265463
+    },
+    {
+      "feature": "is_holiday",
+      "value": "0",
+      "reference": "0.0",
+      "contribution": 0.0
+    },
+    {
+      "feature": "event_count_prev_day",
+      "value": "0.0",
+      "reference": "0.0",
+      "contribution": 0.0
+    },
+    {
+      "feature": "district",
+      "value": "Восток",
+      "reference": "Восток",
+      "contribution": 0.0
+    }
+  ],
+  "method": "32 fixed-seed permutation paths from a past-only reference"
+}

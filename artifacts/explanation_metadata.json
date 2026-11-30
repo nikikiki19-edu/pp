@@ -1,0 +1,10 @@
+{
+  "model_version": "retrain-20261130T094521560505Z",
+  "evaluation_start": "2025-12-02",
+  "evaluation_end": "2025-12-31",
+  "dependence": "Mean over last 200 training reference rows",
+  "importance_periods": [
+    "early_unseen",
+    "late_unseen"
+  ]
+}

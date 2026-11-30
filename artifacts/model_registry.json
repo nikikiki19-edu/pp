@@ -1,0 +1,208 @@
+{
+  "active_version": "retrain-20261130T094521560505Z",
+  "versions": [
+    {
+      "version": "ridge-c132119671ec6931",
+      "model": "ridge",
+      "artifact": "model_ridge-c132119671ec6931.joblib",
+      "metadata_artifact": "metadata_ridge-c132119671ec6931.json",
+      "status": "archived",
+      "metrics": {
+        "validation": {
+          "MAE": 48.26700856437599,
+          "RMSE": 70.94422699766784,
+          "WAPE": 0.12368847608283512,
+          "MAPE": 13.44993554497152
+        },
+        "holdout": {
+          "MAE": 44.644419553481264,
+          "RMSE": 64.60422209404342,
+          "WAPE": 0.16340259099873047,
+          "MAPE": 18.32132673464434
+        }
+      },
+      "features": [
+        "trips_roll_mean_28",
+        "trips_roll_mean_7",
+        "trips_lag_7",
+        "trips_lag_1",
+        "trips_lag_14",
+        "station_count_prev_day",
+        "available_bikes_prev_day",
+        "temp_c_prev_day",
+        "trips_roll_std_7",
+        "is_weekend",
+        "closed_stations_prev_day",
+        "dow",
+        "day_of_year",
+        "month",
+        "wind_kmh_prev_day",
+        "rain_mm_prev_day",
+        "is_holiday",
+        "event_count_prev_day",
+        "district"
+      ],
+      "data_version": "206c57b74c20ec6e",
+      "created_at": "20261130T094150750147Z",
+      "trained_through": "2025-08-12",
+      "model_parameters": {
+        "ridge": {
+          "alpha": 1.0
+        },
+        "random_forest": {
+          "max_depth": 8
+        },
+        "hist_gradient_boosting": {
+          "max_leaf_nodes": 12
+        }
+      }
+    },
+    {
+      "version": "retrain-20261130T094157195578Z",
+      "status": "archived",
+      "gate_start": "2025-12-02",
+      "gate_end": "2025-12-31",
+      "candidate_trained_through": "2025-12-01",
+      "incumbent_trained_through": "2025-08-12",
+      "incumbent_metrics": {
+        "MAE": 35.78242630583234,
+        "RMSE": 45.83890196742568,
+        "WAPE": 0.16609512442750585,
+        "MAPE": 16.964941143864625
+      },
+      "candidate_metrics": {
+        "MAE": 35.12894257393431,
+        "RMSE": 45.16117613903733,
+        "WAPE": 0.16306177892898488,
+        "MAPE": 16.56030536184436
+      },
+      "rule": "Candidate MAE at least 1% lower on the same 30 unseen dates",
+      "artifact": "model_retrain-20261130T094157195578Z.joblib",
+      "metadata_artifact": "metadata_retrain-20261130T094157195578Z.json",
+      "model": "ridge",
+      "features": [
+        "trips_roll_mean_28",
+        "trips_roll_mean_7",
+        "trips_lag_7",
+        "trips_lag_1",
+        "trips_lag_14",
+        "station_count_prev_day",
+        "available_bikes_prev_day",
+        "temp_c_prev_day",
+        "trips_roll_std_7",
+        "is_weekend",
+        "closed_stations_prev_day",
+        "dow",
+        "day_of_year",
+        "month",
+        "wind_kmh_prev_day",
+        "rain_mm_prev_day",
+        "is_holiday",
+        "event_count_prev_day",
+        "district"
+      ]
+    },
+    {
+      "version": "ridge-5000106ff8cdb873",
+      "model": "ridge",
+      "artifact": "model_ridge-5000106ff8cdb873.joblib",
+      "metadata_artifact": "metadata_ridge-5000106ff8cdb873.json",
+      "status": "archived",
+      "metrics": {
+        "validation": {
+          "MAE": 48.26700856437599,
+          "RMSE": 70.94422699766784,
+          "WAPE": 0.12368847608283512,
+          "MAPE": 13.44993554497152
+        },
+        "holdout": {
+          "MAE": 44.644419553481264,
+          "RMSE": 64.60422209404342,
+          "WAPE": 0.16340259099873047,
+          "MAPE": 18.32132673464434
+        }
+      },
+      "features": [
+        "trips_roll_mean_28",
+        "trips_roll_mean_7",
+        "trips_lag_7",
+        "trips_lag_1",
+        "trips_lag_14",
+        "station_count_prev_day",
+        "available_bikes_prev_day",
+        "temp_c_prev_day",
+        "trips_roll_std_7",
+        "is_weekend",
+        "closed_stations_prev_day",
+        "dow",
+        "day_of_year",
+        "month",
+        "wind_kmh_prev_day",
+        "rain_mm_prev_day",
+        "is_holiday",
+        "event_count_prev_day",
+        "district"
+      ],
+      "data_version": "206c57b74c20ec6e",
+      "created_at": "20261130T094516473179Z",
+      "trained_through": "2025-08-12",
+      "model_parameters": {
+        "ridge": {
+          "alpha": 1.0
+        },
+        "random_forest": {
+          "max_depth": 8
+        },
+        "hist_gradient_boosting": {
+          "max_leaf_nodes": 12
+        }
+      }
+    },
+    {
+      "version": "retrain-20261130T094521560505Z",
+      "status": "production",
+      "gate_start": "2025-12-02",
+      "gate_end": "2025-12-31",
+      "candidate_trained_through": "2025-12-01",
+      "incumbent_trained_through": "2025-08-12",
+      "incumbent_metrics": {
+        "MAE": 35.78242630583234,
+        "RMSE": 45.83890196742568,
+        "WAPE": 0.16609512442750585,
+        "MAPE": 16.964941143864625
+      },
+      "candidate_metrics": {
+        "MAE": 35.12894257393431,
+        "RMSE": 45.16117613903733,
+        "WAPE": 0.16306177892898488,
+        "MAPE": 16.56030536184436
+      },
+      "rule": "Candidate MAE at least 1% lower on the same 30 unseen dates",
+      "artifact": "model_retrain-20261130T094521560505Z.joblib",
+      "metadata_artifact": "metadata_retrain-20261130T094521560505Z.json",
+      "model": "ridge",
+      "features": [
+        "trips_roll_mean_28",
+        "trips_roll_mean_7",
+        "trips_lag_7",
+        "trips_lag_1",
+        "trips_lag_14",
+        "station_count_prev_day",
+        "available_bikes_prev_day",
+        "temp_c_prev_day",
+        "trips_roll_std_7",
+        "is_weekend",
+        "closed_stations_prev_day",
+        "dow",
+        "day_of_year",
+        "month",
+        "wind_kmh_prev_day",
+        "rain_mm_prev_day",
+        "is_holiday",
+        "event_count_prev_day",
+        "district"
+      ]
+    }
+  ],
+  "rollback_rule": "Restore the latest archived version if monitoring recommends rollback and its holdout MAE is better."
+}

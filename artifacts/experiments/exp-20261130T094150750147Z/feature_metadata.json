@@ -1,0 +1,31 @@
+{
+  "numeric": [
+    "trips_lag_1",
+    "trips_lag_7",
+    "trips_lag_14",
+    "trips_roll_mean_7",
+    "trips_roll_mean_28",
+    "trips_roll_std_7",
+    "temp_c_prev_day",
+    "rain_mm_prev_day",
+    "wind_kmh_prev_day",
+    "available_bikes_prev_day",
+    "closed_stations_prev_day",
+    "station_count_prev_day",
+    "event_count_prev_day",
+    "incident_count_prev_day",
+    "closure_count_prev_day",
+    "event_impact_prev_day",
+    "dow",
+    "month",
+    "day_of_year",
+    "is_weekend",
+    "is_holiday"
+  ],
+  "categorical": [
+    "district"
+  ],
+  "target": "trips",
+  "data_version": "206c57b74c20ec6e",
+  "leakage_guard": "Only previous-day observations and current calendar. No future interpolation or target clipping."
+}

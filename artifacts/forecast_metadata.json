@@ -1,0 +1,6 @@
+{
+  "target_date": "2026-01-01",
+  "observed_through": "2025-12-31",
+  "assumption": "Previous-day weather and station measurements. No future actual observations.",
+  "model_version": "retrain-20261130T094521560505Z"
+}

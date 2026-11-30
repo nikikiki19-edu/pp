@@ -1,0 +1,7 @@
+model,parameters,MAE,RMSE
+ridge,"{""alpha"": 1.0}",48.26700856437599,70.94422699766784
+ridge,"{""alpha"": 10.0}",48.419116656879126,71.05305171000273
+random_forest,"{""max_depth"": 8}",49.408082207241684,71.92464261472003
+random_forest,"{""max_depth"": null}",49.96144353726291,72.51824089733233
+hist_gradient_boosting,"{""max_leaf_nodes"": 12}",51.318961610354634,74.38830981253355
+hist_gradient_boosting,"{""max_leaf_nodes"": 24}",53.880150804937955,76.78532168026325

@@ -1,0 +1,15 @@
+{
+  "all_features_validation": {
+    "MAE": 48.28050921230632,
+    "RMSE": 70.96105379637552,
+    "WAPE": 0.12372307268656717,
+    "MAPE": 13.451950901923945
+  },
+  "selected_features_validation": {
+    "MAE": 48.26700856437599,
+    "RMSE": 70.94422699766784,
+    "WAPE": 0.12368847608283512,
+    "MAPE": 13.44993554497152
+  },
+  "selection_uses_train_only": true
+}

@@ -1,0 +1,9 @@
+{
+  "rows_input": 3655,
+  "rows_output": 3508,
+  "missing_targets_excluded": 7,
+  "data_version": "206c57b74c20ec6e",
+  "feature_count": 24,
+  "date_min": "2024-01-29",
+  "date_max": "2025-12-31"
+}

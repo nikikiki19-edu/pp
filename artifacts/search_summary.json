@@ -1,0 +1,18 @@
+{
+  "budget": 6,
+  "evaluated": 6,
+  "validation_start": "2025-03-25",
+  "validation_end": "2025-08-12",
+  "holdout_used": false,
+  "best": {
+    "ridge": {
+      "alpha": 1.0
+    },
+    "random_forest": {
+      "max_depth": 8
+    },
+    "hist_gradient_boosting": {
+      "max_leaf_nodes": 12
+    }
+  }
+}

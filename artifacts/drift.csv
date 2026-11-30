@@ -1,0 +1,14 @@
+feature,psi,simulated
+temp_c_prev_day,5.764550385791777,False
+trips_roll_mean_28,3.4545406943107744,False
+trips_roll_mean_7,1.8877156781906823,False
+rain_mm_prev_day,0.41282624948391455,False
+trips_roll_std_7,0.3167498808675184,False
+trips_lag_1,0.2439576594373371,False
+trips_lag_7,0.24178359440142283,False
+trips_lag_14,0.2181308634118385,False
+wind_kmh_prev_day,0.1908371306009277,False
+available_bikes_prev_day,0.07480949697238756,False
+station_count_prev_day,0.06969817156523868,False
+closed_stations_prev_day,0.005535205895202136,False
+event_count_prev_day,0.0,False

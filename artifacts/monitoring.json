@@ -1,0 +1,36 @@
+{
+  "model_version": "retrain-20261130T094521560505Z",
+  "selected_model": "ridge",
+  "simulate_drift": false,
+  "drift_alert": true,
+  "quality_alert": false,
+  "action": "retrain_and_compare",
+  "thresholds": {
+    "psi": 0.5,
+    "quality_multiplier": 1.15
+  },
+  "quality": {
+    "MAE": 35.12894257393431,
+    "RMSE": 45.16117613903733,
+    "WAPE": 0.16306177892898488,
+    "MAPE": 16.56030536184436
+  },
+  "baseline_quality": {
+    "MAE": 51.24,
+    "RMSE": 68.82141139693857,
+    "WAPE": 0.23784620145443292,
+    "MAPE": 25.611830350242798
+  },
+  "recent_quality": {
+    "MAE": 35.12894257393431,
+    "RMSE": 45.16117613903733,
+    "WAPE": 0.16306177892898488,
+    "MAPE": 16.56030536184436
+  },
+  "quality_reference_mae": 48.26700856437599,
+  "max_psi": 5.764550385791777,
+  "rule": "Retrain when any monitored non-calendar feature has PSI above the threshold or recent MAE exceeds saved reference MAE by the configured multiplier.",
+  "evaluated_start": "2025-12-02",
+  "evaluated_end": "2025-12-31",
+  "checked_at": "2026-11-30T09:48:19.293671+00:00"
+}

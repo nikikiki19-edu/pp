@@ -1,0 +1,154 @@
+{
+  "experiment_id": "exp-20261130T094150750147Z",
+  "timestamp": "20261130T094150750147Z",
+  "data_version": "206c57b74c20ec6e",
+  "seed": 42,
+  "models": [
+    "seasonal_naive",
+    "ridge",
+    "random_forest",
+    "hist_gradient_boosting"
+  ],
+  "selected_model": "ridge",
+  "features": [
+    "trips_roll_mean_28",
+    "trips_roll_mean_7",
+    "trips_lag_7",
+    "trips_lag_1",
+    "trips_lag_14",
+    "station_count_prev_day",
+    "available_bikes_prev_day",
+    "temp_c_prev_day",
+    "trips_roll_std_7",
+    "is_weekend",
+    "closed_stations_prev_day",
+    "dow",
+    "day_of_year",
+    "month",
+    "wind_kmh_prev_day",
+    "rain_mm_prev_day",
+    "is_holiday",
+    "event_count_prev_day",
+    "district"
+  ],
+  "validation": {
+    "train_end": "2025-03-24",
+    "validation_end": "2025-08-12",
+    "holdout_start": "2025-08-13"
+  },
+  "metrics": {
+    "seasonal_naive": {
+      "validation": {
+        "MAE": 66.30867709815078,
+        "RMSE": 97.45269852344846,
+        "WAPE": 0.16992184652173278,
+        "MAPE": 18.344756715815898
+      },
+      "holdout": {
+        "MAE": 59.19318181818182,
+        "RMSE": 87.81527616122793,
+        "WAPE": 0.21665236944032856,
+        "MAPE": 23.963651997038962
+      }
+    },
+    "ridge": {
+      "validation": {
+        "MAE": 48.26700856437599,
+        "RMSE": 70.94422699766784,
+        "WAPE": 0.12368847608283512,
+        "MAPE": 13.44993554497152
+      },
+      "holdout": {
+        "MAE": 44.644419553481264,
+        "RMSE": 64.60422209404342,
+        "WAPE": 0.16340259099873047,
+        "MAPE": 18.32132673464434
+      }
+    },
+    "random_forest": {
+      "validation": {
+        "MAE": 49.408082207241684,
+        "RMSE": 71.92464261472003,
+        "WAPE": 0.12661257815964197,
+        "MAPE": 13.68971312424627
+      },
+      "holdout": {
+        "MAE": 44.219568299269675,
+        "RMSE": 63.946802695844056,
+        "WAPE": 0.16184759719611036,
+        "MAPE": 18.173067836321334
+      }
+    },
+    "hist_gradient_boosting": {
+      "validation": {
+        "MAE": 51.318961610354634,
+        "RMSE": 74.38830981253355,
+        "WAPE": 0.13150937554524922,
+        "MAPE": 14.489835072714213
+      },
+      "holdout": {
+        "MAE": 45.291810193581654,
+        "RMSE": 65.76147941678796,
+        "WAPE": 0.16577209896946365,
+        "MAPE": 18.579423573358767
+      }
+    }
+  },
+  "config": {
+    "seed": 42,
+    "city": "Demo City",
+    "start_date": "2024-01-01",
+    "end_date": "2025-12-31",
+    "districts": [
+      "Центр",
+      "Север",
+      "Юг",
+      "Запад",
+      "Восток"
+    ],
+    "paths": {
+      "source": "data/source",
+      "raw": "data/raw",
+      "processed": "data/processed",
+      "artifacts": "artifacts"
+    },
+    "target": "trips",
+    "validation": {
+      "train_fraction": 0.6,
+      "validation_fraction": 0.2,
+      "holdout_fraction": 0.2
+    },
+    "ingest": {
+      "max_attempts": 3,
+      "backoff_seconds": 0.05
+    },
+    "monitoring": {
+      "psi_warning": 0.5,
+      "quality_multiplier": 1.15,
+      "recent_window_days": 30,
+      "reference_window_days": 180
+    },
+    "model_parameters": {
+      "ridge": {
+        "alpha": 1.0
+      },
+      "random_forest": {
+        "max_depth": 8
+      },
+      "hist_gradient_boosting": {
+        "max_leaf_nodes": 12
+      }
+    }
+  },
+  "model_parameters": {
+    "ridge": {
+      "alpha": 1.0
+    },
+    "random_forest": {
+      "max_depth": 8
+    },
+    "hist_gradient_boosting": {
+      "max_leaf_nodes": 12
+    }
+  }
+}

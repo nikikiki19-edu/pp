@@ -1,0 +1,65 @@
+{
+  "model_version": "ridge-5000106ff8cdb873",
+  "selected_model": "ridge",
+  "serving_artifact": "model_ridge-5000106ff8cdb873.joblib",
+  "features": [
+    "trips_roll_mean_28",
+    "trips_roll_mean_7",
+    "trips_lag_7",
+    "trips_lag_1",
+    "trips_lag_14",
+    "station_count_prev_day",
+    "available_bikes_prev_day",
+    "temp_c_prev_day",
+    "trips_roll_std_7",
+    "is_weekend",
+    "closed_stations_prev_day",
+    "dow",
+    "day_of_year",
+    "month",
+    "wind_kmh_prev_day",
+    "rain_mm_prev_day",
+    "is_holiday",
+    "event_count_prev_day",
+    "district"
+  ],
+  "numeric_features": [
+    "trips_roll_mean_28",
+    "trips_roll_mean_7",
+    "trips_lag_7",
+    "trips_lag_1",
+    "trips_lag_14",
+    "station_count_prev_day",
+    "available_bikes_prev_day",
+    "temp_c_prev_day",
+    "trips_roll_std_7",
+    "is_weekend",
+    "closed_stations_prev_day",
+    "dow",
+    "day_of_year",
+    "month",
+    "wind_kmh_prev_day",
+    "rain_mm_prev_day",
+    "is_holiday",
+    "event_count_prev_day"
+  ],
+  "categorical_features": [
+    "district"
+  ],
+  "target": "trips",
+  "seed": 42,
+  "data_version": "206c57b74c20ec6e",
+  "created_at": "20261130T094516473179Z",
+  "trained_through": "2025-08-12",
+  "model_parameters": {
+    "ridge": {
+      "alpha": 1.0
+    },
+    "random_forest": {
+      "max_depth": 8
+    },
+    "hist_gradient_boosting": {
+      "max_leaf_nodes": 12
+    }
+  }
+}
