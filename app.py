@@ -94,7 +94,8 @@ def run_dashboard() -> None:
         with st.expander('История проверок'):
             log = pd.read_json(ARTIFACTS / 'monitoring_log.jsonl', lines=True)
             st.dataframe(log[['checked_at','model_version','action','quality_alert','max_psi']], hide_index=True)
-    st.caption(f"Последний эксперимент: {metrics['experiment_id']}. Команда воспроизведения приведена в README.")
+    st.caption(f"Последний эксперимент: {metrics['experiment_id']}")
+    st.code(f"PYTHONPATH=src python3 -m micromobility.pipeline replay --experiment-id {metrics['experiment_id']}", language="bash")
 
 
 if __name__ == "__main__":
